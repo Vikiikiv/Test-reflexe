@@ -1,0 +1,32 @@
+body {
+    background-color: #2c2828;
+    color: #eee;
+    font-family: Arial, sans-serif;
+    width: 800px;
+    margin: auto;
+}
+
+h1 {
+    color: #f5c542;
+}
+
+form {
+    border: 2px solid #f54242;
+    padding: 20px;
+    border-radius: 10px;
+    background-color: #fde506dc;
+    border-width: 5px;
+}
+
+label {
+    display: block;
+    margin-bottom: 10px;
+}
+
+input, select {
+    width: 100%;
+}
+
+button {
+    margin-top: 10px;
+}

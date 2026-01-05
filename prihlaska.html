@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <title>Přihláška</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Přihláška do klubu</h1>
+
+<form action="https://formsubmit.co/vhubackova@spskt.cz" method="POST">
+
+<label>Předzívka:
+<input type="text" name="prezdivka" required>
+</label>
+
+<label>Počet ukončených semestrů:
+<input type="number" name="semestry">
+</label>
+
+<label>Číslo oblíbených dveří:
+<input type="text" name="dvere" pattern="[A-Z]{2}[0-9]{3}">
+</label>
+
+<label>Oblíbený typ matice:
+<select name="matice">
+    <option>symetrická</option>
+    <option>diagonální</option>
+    <option>náhodná</option>
+</select>
+</label>
+
+<label>Vztah ke kvadratickým formám:
+<input type="range" min="0" max="100" value="50" id="posuvnik">
+<span id="hodnota">50</span>
+</label>
+
+<fieldset>
+<legend>Důkaz rozlišit</legend>
+<label><input type="checkbox" name="dukaz" value="pozitivni"> pozitivně definitní</label>
+<label><input type="checkbox" name="dukaz" value="semidefinitni"> semidefinitní</label>
+<label><input type="checkbox" name="dukaz" value="indefinitni"> indefinitní</label>
+<label><input type="checkbox" name="dukaz" value="negativni"> záleží na náladě</label>
+</fieldset>
+
+<label>Obrázek testu z LA:
+<input type="file" name="obrazek">
+</label>
+
+<label>Email:
+<input type="email" id="email1" required>
+</label>
+
+<label>Email znovu:
+<input type="email" id="email2" required>
+</label>
+
+<p id="varovani"></p>
+
+<button type="submit">Odeslat přihlášku</button>
+<button type="reset">Reset</button>
+
+<script src="script.js"></script>
+</form>
+
+
+
+<a href="index.html" class="odkaz">Zpět na hlavní stránku</a>
+</body>
+</html>
